@@ -1,0 +1,10 @@
+metric,unit,A3_mean,A3_sd,FULL_mean,FULL_sd
+HV,us*mJ,9983.15,61.71,10127.94,15.04
+Distinct points,count,192.9,2.7,195.8,2.0
+Generations,count,17790,3041,7215,2199
+CPU time,s,16.85,3.36,12.46,3.91
+Elapsed time,s,17.36,3.60,12.90,4.27
+Minimum time,us,3069.63,5.63,3071.26,6.44
+Minimum energy,mJ,3.08285,0.01607,3.04242,0.00016
+Valid chromosomes,count,2000,,2000,
+Stagnation criterion met,runs out of 10,4,,10,
