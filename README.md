@@ -1,6 +1,6 @@
 # Cost-guided NSGA-II for Reconfigurable NPUs
 
-Course research project: **Joint Shape and Frequency Optimization of Reconfigurable NPUs under Energy Budget Constraints** — Jihyun Lee, 2026.
+**Joint Shape and Frequency Optimization of Reconfigurable NPUs under Energy Budget Constraints** 
 
 This project jointly optimizes array shape, dataflow, buffer partitioning and core frequency for a workload of 67 GEMM operations. The proposed mutation uses precomputed analytical costs and neighboring DVFS transitions to guide NSGA-II search.
 
