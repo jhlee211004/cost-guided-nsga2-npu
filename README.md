@@ -1,6 +1,6 @@
 # Cost-guided NSGA-II for Reconfigurable NPUs
 
-Reproducibility repository for **Joint Shape and Frequency Optimization of Reconfigurable NPUs under Energy Budget Constraints** (Jihyun Lee).
+Reproducibility repository for **Joint Shape and Frequency Optimization of Reconfigurable NPUs under Energy Budget Constraints** .
 
 This implementation jointly selects logical array shape, dataflow, on-chip buffer partitioning and core frequency for a fixed-order synthetic workload of 67 GEMM operations. Operation-level analytical costs are precomputed; workload-level evaluation includes DVFS transition overhead. The proposed mutation uses candidate shortlisting and local transition-aware cost evaluation. Both evolutionary methods start from paired random initial populations.
 
